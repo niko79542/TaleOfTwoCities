@@ -1,0 +1,1 @@
+Hybrid search (pgvector + tsvector), RRF scoring, and RAG answer generation.

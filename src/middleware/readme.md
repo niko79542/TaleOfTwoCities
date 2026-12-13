@@ -1,0 +1,1 @@
+Fastify/Hono hooks for logging, error handling, CORS/auth, etc.

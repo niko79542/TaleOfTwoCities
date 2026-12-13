@@ -1,0 +1,1 @@
+Markdown parser, chunker, embedder, and Postgres upsert/re-index script (run via CLI or an admin endpoint).
