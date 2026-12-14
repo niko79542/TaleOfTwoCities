@@ -61,6 +61,8 @@ So, I should be clear that the vast majority of the Tesla production system is a
 
 One example would be, we have this – this is sort of ironically foolish – we had these fiberglass mats on the top of the battery pack. They're basically fluff.
 
+## Stuff
+
 So, we tried to automate the placement and bonding of fluff to the top of the battery pack, which is ridiculous. So, we had fluffer bot, which was really an incredibly difficult machine to make work.
 
 Machines are not good at picking up pieces of fluff. Human hands are way better at doing that.
@@ -104,6 +106,8 @@ So there's going to be a lot of barnacle removal. All right.
 You guys want to make any comments? 
 
 Thank you, Elon. Sherry, let's go to the first question.
+
+## Stuff 
 
 Thank you. Our first question comes from Brian Johnson with Barclays.
 

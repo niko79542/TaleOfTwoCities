@@ -59,6 +59,9 @@ Q4 I would say was pretty close to our projection. We were literally within hour
 year on year. I would say the credit card was a background issue in Q3, continues to be a background issue. But the larger thing is that it's just the
 next 50 million are a little harder than the first 50 million in terms of growth, and we're doing everything on the content side, on the product side.
 2
+
+## Closing Remarks
+
 THOMSON REUTERS STREETEVENTS | www.streetevents.com | Contact Us
 ©2016 Thomson Reuters. All rights reserved. Republication or redistribution of Thomson Reuters content, including by framing or similar means, is prohibited
 without the prior written consent of Thomson Reuters. 'Thomson Reuters' and the Thomson Reuters logo are registered trademarks of Thomson Reuters and its
@@ -148,6 +151,9 @@ programming this year alone. So it is a function of as our budget continues to g
 and we're creating programming. As a percentage of our spend, the original spending is growing, but as an absolute, their licensing dollars are
 continuing to grow as well. And FOX is an important vendor for us, just like they all are. We're also a very important source of revenue for them.
 4
+
+## Q and A
+
 THOMSON REUTERS STREETEVENTS | www.streetevents.com | Contact Us
 ©2016 Thomson Reuters. All rights reserved. Republication or redistribution of Thomson Reuters content, including by framing or similar means, is prohibited
 without the prior written consent of Thomson Reuters. 'Thomson Reuters' and the Thomson Reuters logo are registered trademarks of Thomson Reuters and its
@@ -289,6 +295,9 @@ operating leverage last year than perhaps we all thought heading into the year. 
 Is that just being conservative or do you expect maybe some change in amortization rate to slow the margin expansion down? What color can you
 give us about the pace of US margins?
 David Wells
+
+## More Questions
+
 - Netflix, Inc. - CFO
 Well, not the latter. I would say there are a couple of points on this. One is that to the extent that we launched rest of world and it was a little earlier
 than maybe 24 months ago that we would have been fully global or near fully global, I would say the US P&L did receive a little bit of relief, right.
@@ -378,6 +387,9 @@ affiliated companies.
 JANUARY 19, 2016 / 10:00PM, NFLX - Q4 2015 Netflix Inc Earnings Call
 Reed Hastings
 - Netflix, Inc. - CEO
+
+## More Questions
+
 HBO's been a great competitor, one we admire for a very long time. You might have seen the recent news that they now are offering HBO Now
 direct to consumer in multiple new nations. They started just in the Nordics, then some countries in Latin America, now in Spain. They will be a
 formidable global competitor over time, again, independent of their ownership.
@@ -483,230 +495,3 @@ We're not seeing it so far.
 Peter Kafka
 - Re/code - Analyst
 Thanks.
-Ben Swinburne
-- Morgan Stanley - Analyst
-Let's talk a little bit more about the 2016 launches. Can you guys talk about how the go-to-market strategy is for these markets versus, say, prior
-international markets? Maybe at a high level operationally when you're thinking about markets like India or parts of Africa, what's different about
-what you're doing here versus what we've seen before?
-Reed Hastings
-- Netflix, Inc. - CEO
-It's extremely similar to how we launched Latin America where there's a couple countries that we focused on directly, and there's still some countries
-that we haven't yet visited four or five years later, but we have a lot of members. So the Internet's a beautiful thing because of its openness. So
-again, it's very similar to our Latin America launch.
-Ben Swinburne
-- Morgan Stanley - Analyst
-And anything you're doing on the payment side, since you brought up Latin America, I think that was a challenge initially? I'm sure you've learned
-a lot. But what can you do proactively in some of these markets to help smooth that for the consumer?
-12
-THOMSON REUTERS STREETEVENTS | www.streetevents.com | Contact Us
-©2016 Thomson Reuters. All rights reserved. Republication or redistribution of Thomson Reuters content, including by framing or similar means, is prohibited
-without the prior written consent of Thomson Reuters. 'Thomson Reuters' and the Thomson Reuters logo are registered trademarks of Thomson Reuters and its
-affiliated companies.
-JANUARY 19, 2016 / 10:00PM, NFLX - Q4 2015 Netflix Inc Earnings Call
-David Wells
-- Netflix, Inc. - CFO
-I'll take a that one. So I think we've got a pretty robust payments team. We've invested internally in building that out, getting smart in terms of the
-payment systems across the world. We're pressing on gift cards and prepaid cards that might open up to the market to those people that don't
-have access to a credit, debit card. But in rest of world, again it's pretty early days, and I think we'll take the approach that we took in Latin America,
-which is just to look at our next best opportunities to open up additional pockets of the market. We've done this before, not just in LatAm, but in
-other places. We'll continue with that play book in the rest of the world.
-Our partners are another element of this, right. So Reed mentioned iOS. We'll be looking to draft off of large partners in the group in terms of iOS,
-Android, and other options. And there's a lot of evolution going on in the payments world. I got misquoted at Citi by saying that we're interested
-in Bitcoin. But what I said was it would be nice to have in 5 to 10 years a borderless currency like Bitcoin. I think those people that are so excited
-about it are interested in breaking down those barriers and in using the power of the Internet and the Internet age to reduce the friction of payments
-that are existing today in some of those banking structures. So we'll be drafting off those long term as well. But in the near term, expect us to
-continue to just knock down the best opportunities in terms of adding local payment methods, credit, debit cards, drafting off partners as well.
-Peter Kafka
-- Re/code - Analyst
-Are you guys -- you're participating with T-Mobile in their binge-on program. Are you going to work on Verizon on, I think you're calling it Freebie,
-I think they announced today?
-Reed Hastings
-- Netflix, Inc. - CEO
-I don't know enough of the details of Freebie. But generally the great thing what T-Mo is doing is making unlimited video consumption a possibility
-with freedom from worrying about the data caps. And the quid pro quo from the customer's standpoint on binge-on is that they only get DVD
-quality on their 4- or 5-inch screen. Which when you look at the DVD quality is actually very, very good. But that's a really unique program that
-T-Mo's done and it's seeing a great reception amongst our users, and we're seeing viewing going up. And I think T-Mo is seeing some real positive
-benefits from that. So we hope those kind of programs expand.
-Peter Kafka
-- Re/code - Analyst
-Reed, can you explain why you're comfortable in participating in programs like that and how that differs from stuff you've complained about at
-Comcast in the past with their data caps?
-Reed Hastings
-- Netflix, Inc. - CEO
-Well, it's voluntary on the customer. Any customer of T-Mo's can decide to turn it on or turn it off. That would be a big difference. And then they're
-not charging any of the providers. It's an open program. Many of our competitors, such as Hulu and HBO are in the program also. But it's an open,
-no charge program where they're really focused on trying to give the customer some optionality of limited to DVD quality and then you get
-unlimited viewing, which their customers are choosing in droves.
-Peter Kafka
-- Re/code - Analyst
-So you don't feel it's a network putting its thumb and saying we favor this kind of programming from this kind of studio or this kind of service.
-Reed Hastings
-- Netflix, Inc. - CEO
-Correct. That's the big difference. That's right.
-13
-THOMSON REUTERS STREETEVENTS | www.streetevents.com | Contact Us
-©2016 Thomson Reuters. All rights reserved. Republication or redistribution of Thomson Reuters content, including by framing or similar means, is prohibited
-without the prior written consent of Thomson Reuters. 'Thomson Reuters' and the Thomson Reuters logo are registered trademarks of Thomson Reuters and its
-affiliated companies.
-JANUARY 19, 2016 / 10:00PM, NFLX - Q4 2015 Netflix Inc Earnings Call
-Peter Kafka
-- Re/code - Analyst
-Thanks.
-Ben Swinburne
-- Morgan Stanley - Analyst
-Reed, why did you go with the $7.50, $8 price point in these international markets, particularly emerging markets where that's a relatively expensive
-price? Do you reserve the right to go down market over time as well?
-Reed Hastings
-- Netflix, Inc. - CEO
-Well we're starting out definitely appealing to elites. I mentioned that in Russia and Eastern Europe we're still in English. In Vietnam and Cambodia
-we're in English. So we're serving elites. You can think of them as a shorthand as iPhone owners. So they've paid $800 for an iPhone. They're
-comfortable with entertainment in English. And so for them, $8, $10 is a sweet spot price. Certainly in future years as we do more and more in
-trying to expand into the mass market, we can look at additional pricing options, but we feel good about our pricing and the value for these global
-originals right now.
-Ben Swinburne
-- Morgan Stanley - Analyst
-And just on these international markets, there's been a lot of press coverage on the VPN situation and proxies. Maybe you could walk us through
-what you are doing as a Company that's going to change your policy from prior periods. And could you envision a situation where that might
-impact your net adds because you have millions of customers in an international market that suddenly went from having a fake US account to
-having no access.
-Reed Hastings
-- Netflix, Inc. - CEO
-I don't think we'll see any impact. We've always enforced proxy blocking with a black list. Now we've got an expanded and enhanced black list. So
-I don't think we're going to see any huge change.
-Peter Kafka
-- Re/code - Analyst
-Just to be clear, so if you don't think there's going to be any huge change with the VPNs and other proxy work arounds, then why go ahead and
-do it at all? Is this purely to placate content providers?
-Reed Hastings
-- Netflix, Inc. - CEO
-You can call it placate or you can call it catering to their desires, which they have legitimate desires. If we license content in Canada, it's not fair for
-us to be or our customers to be getting that if we've only paid for Canada. So we're trying to pay for it all by shifting to global licenses, and we're
-working with content providers on that. It's perfectly reasonable what the content owners want, and we know there will be some people affected
-that are using it today which is why we wanted to be open about it. But it's really a continuation of what we've always done now with this enhanced
-black list and some other techniques.
-14
-THOMSON REUTERS STREETEVENTS | www.streetevents.com | Contact Us
-©2016 Thomson Reuters. All rights reserved. Republication or redistribution of Thomson Reuters content, including by framing or similar means, is prohibited
-without the prior written consent of Thomson Reuters. 'Thomson Reuters' and the Thomson Reuters logo are registered trademarks of Thomson Reuters and its
-affiliated companies.
-JANUARY 19, 2016 / 10:00PM, NFLX - Q4 2015 Netflix Inc Earnings Call
-Ted Sarandos
-- Netflix, Inc. - Chief Content Officer
-And remember, all of our originals are fully global. They go live in every country at the same time around the world. Increasingly, we are spending
-most of our licensing dollars on content that's successful in that way, from small things all the way to big things, like the Oscar-nominated movie
-The Big Short. We'll have the pay TV window around the world so people will be able to watch that movie on Netflix wherever they are.
-Reed Hastings
-- Netflix, Inc. - CEO
-In the past, you've cited piracy as a major competitor. Any concern that the VPN and proxy work-arounds will push some of your users back to
-piracy?
-Operator
-If we see that, there's probably so few of them, it's not a big contributor to overall global piracy. Overall global piracy is a big problem. We're working
-with all the content owners partially to be a great carrot and also to have the other services like HBO and Amazon be great carrots, and so we can
-work together on this anti-piracy agenda.
-Ted Sarandos
-- Netflix, Inc. - Chief Content Officer
-Yes, and I think geo filter hacking and piracy are maybe distant cousins at best. I think of geo filter hacking as people hacking to pay versus piracy
-where people are hacking not to pay.
-Ben Swinburne
-- Morgan Stanley - Analyst
-Curious if you guys could talk about where you're investing on the technology side. I think your long-term letter talked about over $700 million in
-tech and development in 2016. There's some comments in the letter about complexity based in coding. What I'd love to hear beyond the general
-areas you're spending money is what are you doing to reduce the required speed or bit rate that's needed to stream and enjoy Netflix? I'm particularly
-thinking about the 2016 maybe mobile first markets.
-Reed Hastings
-- Netflix, Inc. - CEO
-I think the whole industry is working on these advanced versions of H265 to be able to do very high quality encoding with small bit rates. And so
-YouTube's made great progress on that. We've made great progress. I think again, people have been working on efficient video encoding for 50
-years. It's one of the classic computer science problems, so we're seeing good progress there. We're seeing a lot of progress on our algorithms and
-being able to rank videos for each person, even better being able to promote to the right person, the right content. Hopefully you've seen some
-of that in your own experience where the suggestions, that is the billboard at the top of the page, are more often very appropriate and something
-you're just dying to watch.
-Ben Swinburne
-- Morgan Stanley - Analyst
-What are the minimum speeds you think someone's going to need in a market like India on fixed line or on mobile to actually stream Netflix?
-Reed Hastings
-- Netflix, Inc. - CEO
-The minimums are around half a megabit, so that's been consistent in the past. It's a fairly low quality picture. It's around 700 or 800 kilobit to be
-able to do DVD quality.
-15
-THOMSON REUTERS STREETEVENTS | www.streetevents.com | Contact Us
-©2016 Thomson Reuters. All rights reserved. Republication or redistribution of Thomson Reuters content, including by framing or similar means, is prohibited
-without the prior written consent of Thomson Reuters. 'Thomson Reuters' and the Thomson Reuters logo are registered trademarks of Thomson Reuters and its
-affiliated companies.
-JANUARY 19, 2016 / 10:00PM, NFLX - Q4 2015 Netflix Inc Earnings Call
-Ben Swinburne
-- Morgan Stanley - Analyst
-Thank you.
-Peter Kafka
-- Re/code - Analyst
-You guys have said a few times now that the Making of a Murderer surprised you, its success surprised you. Can you talk a bit about why you had
-more modest expectations for it, and whether that -- the surprise of that success has gone -- had you sort of rethink your modeling?
-Reed Hastings
-- Netflix, Inc. - CEO
-Well it surprised me because I know so little about these things. When I met with the film makers and heard about the murderer sequence was
-interesting, but I thought it would be a specialty thing. I would say Ted and his team aren't that surprised. They always believed in this content.
-Ted Sarandos
-- Netflix, Inc. - Chief Content Officer
-It had a -- there was something very special about it from the beginning. When it came to us, it was seven years in the making already. This came
-to us over three years ago. And recognized then, even before making original docs, that they had something really special on their hands. The
-surprise has been to see it perform at the level of some of our scripted series. Even our best documentary series have done very, very well but not
-performed in such mainstream numbers.
-Peter Kafka
-- Re/code - Analyst
-Given that surprise, you thought all right, we're going to sort of rethink how we evaluate some of our shows. Or you're just sort of, this is a happy
-success and you're happy to move on with it?
-Ted Sarandos
-- Netflix, Inc. - Chief Content Officer
-It's on the continuum of expanding our genres anyway. So it's only our second documentary series. We started with Chef's Table, which was a very
-different show. The next documentary series will probably be very different from Making a Murderer as well. In fact, it starts in a couple of weeks,
-or this week, I'm sorry, Chelsea Handler's Chelsea Does will be our next documentary series.
-Reed Hastings
-- Netflix, Inc. - CEO
-We should take one more question and then let everyone go.
-Peter Kafka
-- Re/code - Analyst
-Real quickly. Ted, I guess for Ted. Your competitors report that you're, in many cases, overspending by a significant amount for original programming
-as well as repeats. Do you think that gap's going to continue, do you think it's going to increase, or do think eventually fall in line with what they're
-spending?
-16
-THOMSON REUTERS STREETEVENTS | www.streetevents.com | Contact Us
-©2016 Thomson Reuters. All rights reserved. Republication or redistribution of Thomson Reuters content, including by framing or similar means, is prohibited
-without the prior written consent of Thomson Reuters. 'Thomson Reuters' and the Thomson Reuters logo are registered trademarks of Thomson Reuters and its
-affiliated companies.
-JANUARY 19, 2016 / 10:00PM, NFLX - Q4 2015 Netflix Inc Earnings Call
-Ted Sarandos
-- Netflix, Inc. - Chief Content Officer
-First I'd like to thank them for endorsing our spending [to talent]. But the truth of it is the only reason we can, in John's own words, have shock and
-awe spending for a series is because we get shock and awe viewing on that series. Like David said earlier, the efficiency of the content spend has
-been great, meaning that we're spending a lot on great shows and they get a lot of viewing relative to licensed programming or relative to other
-programming as well. So we've been excited about it as part of -- and I think it's a competitive marketplace. Overspending is relative. I'd say if a
-show like The Get Down, like The Crown, which are relatively expensive shows are successful, it's money well spent the way it was for House of
-Cards and Orange is the New Black.
-Reed Hastings
-- Netflix, Inc. - CEO
-Out of respect for one of our long-time questioners and your colleague Rich Greenfield who had a question about Charter, and was it good if
-Charter acquires TWC for the Internet industry, the OTT, I'll answer proactively that I think it would be a tremendous positive for the OTT industry
-because Charter has agreed to a multi-year strong net neutrality policy, something no one else has publicly agreed to. And that that would cover
-not only the Charter footprint but the Time Warner Cable footprint. And that means that we, Hulu, Amazon and others can compete on an open
-basis. And so we think it would be a huge step forward for US policy in terms of OTT. Thank you all, Peter, thank you, Ben. We'll talk to you again
-soon.
-Ben Swinburne
-- Morgan Stanley - Analyst
-Thank you.
-D I S C L A I M E R
-Thomson Reuters reserves the right to make changes to documents, content, or other information on this web site without obligation to notify any person of such changes.
-In the conference calls upon which Event Transcripts are based, companies may make projections or other forward-looking statements regarding a variety of items. Such forward-looking statements are based upon
-current expectations and involve risks and uncertainties. Actual results may differ materially from those stated in any forward-looking statement based on a number of important factors and risks, which are more
-specifically identified in the companies' most recent SEC filings. Although the companies may indicate and believe that the assumptions underlying the forward-looking statements are reasonable, any of the
-assumptions could prove inaccurate or incorrect and, therefore, there can be no assurance that the results contemplated in the forward-looking statements will be realized.
-THE INFORMATION CONTAINED IN EVENT TRANSCRIPTS IS A TEXTUAL REPRESENTATION OF THE APPLICABLE COMPANY'S CONFERENCE CALL AND WHILE EFFORTS ARE MADE TO PROVIDE AN ACCURATE TRANSCRIPTION,
-THERE MAY BE MATERIAL ERRORS, OMISSIONS, OR INACCURACIES IN THE REPORTING OF THE SUBSTANCE OF THE CONFERENCE CALLS. IN NO WAY DOES THOMSON REUTERS OR THE APPLICABLE COMPANY ASSUME
-ANY RESPONSIBILITY FOR ANY INVESTMENT OR OTHER DECISIONS MADE BASED UPON THE INFORMATION PROVIDED ON THIS WEB SITE OR IN ANY EVENT TRANSCRIPT. USERS ARE ADVISED TO REVIEW THE APPLICABLE
-COMPANY'S CONFERENCE CALL ITSELF AND THE APPLICABLE COMPANY'S SEC FILINGS BEFORE MAKING ANY INVESTMENT OR OTHER DECISIONS.
-©2016, Thomson Reuters. All Rights Reserved. 5891032-2016-01-20T05:14:25.397
-17
-THOMSON REUTERS STREETEVENTS | www.streetevents.com | Contact Us
-©2016 Thomson Reuters. All rights reserved. Republication or redistribution of Thomson Reuters content, including by framing or similar means, is prohibited
-without the prior written consent of Thomson Reuters. 'Thomson Reuters' and the Thomson Reuters logo are registered trademarks of Thomson Reuters and its
-affiliated companies.
-JANUARY 19, 2016 / 10:00PM, NFLX - Q4 2015 Netflix Inc Earnings Call

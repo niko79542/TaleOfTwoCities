@@ -114,6 +114,8 @@ So, if you take those as -- those are all, you know, stable and strengthening ar
 
 Some of those people are still -- our teams are all battling omicron right now. But we do see the sun coming out and getting better here over the next number of quarters. And, you know, that's going to be where we're going to put a lot of our effort.
 
+## Q & A
+
 Operator
 
 Our next question is from Doug Anmuth with J.P. Morgan. Please proceed with your question.
@@ -177,6 +179,9 @@ Brian Olsavsky -- Chief Financial Officer
 Sure, Colin, thanks for your questions. On the growth rate, you know, I think it's a combination of things. We've been adding resources in sales and marketing over the last few years, and that is starting to pay off. There was some cutback in spending in the early parts of 2020 that were lapping as people -- different companies had different COVID experience.
 
 Some, their volumes went through the roof. Some, their volumes went through the floor. So, as things have stabilized, I think the lasting thing is that a lot of people made the commitment to go to the cloud, better understood the benefits of that, and probably accelerated their internal timelines for that. And we're there to help, and we're working very hard to make that journey a successful one.
+
+
+## Questions 
 
 And we have a strong team of sales and marketing professionals to help, as well as technical advisors. So, you know, that is what we're seeing, and we're pleased with the acceleration in the business the last four quarters. The -- you know, we will see -- we're also pleased with the efficiency of the infrastructure investment. As I mentioned, the expansion of useful life is not done on an accounting basis unless you have proof that it's actually -- we're seeing it in real life.
 

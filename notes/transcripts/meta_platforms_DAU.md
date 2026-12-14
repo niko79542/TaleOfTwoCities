@@ -46,6 +46,8 @@ A reconciliation of GAAP to non-GAAP measures is included in today's earnings pr
 
 And now, I'd like to turn the call over to Mark.
 
+## CEO Remarks
+
 Mark Zuckerberg
 
 Hi, everyone, and thanks for joining today. This was a solid quarter for our products and business. It was also an important one for our company. In October, we announced that Meta would be our new name and we laid out our vision for the metaverse. And when we shared our plans to Connect, I said this is not something we’re going to do on our own. The metaverse will be built by creators and developers, it will be interoperable, and it will touch many different parts of the economy. In the months since, it’s been exciting to see lots of other companies share their own plans for the metaverse and how their experiences and products might show up too. And I look forward to partnering with a lot of them as we work to bring this to life together.
@@ -174,6 +176,8 @@ And if you look at it, we believe those restrictions from Apple are designed in 
 
 So when it comes to using data, you can think of it that it's not really apples-to-apples for us. And as a result, we believe Google Search ad business could have benefited relative to services like ours is based a different set of restrictions from Apple. And given that Apple continue to take billions of dollars a year from Google Search ads, the incentive clearly exists for this policy discrepancy to continue.
 
+## Q and A
+
 Operator
 
 Our next question is from Eric Sheridan with Goldman Sachs. Please go ahead.
@@ -287,6 +291,8 @@ Mark Zuckerberg
 Sure. And in terms of when there's some aspects to the metaverse showing up, I mean I talked about avatars in my remarks at the beginning and how we're making it to kind of increasingly both expressive and eventually, and we've shown some demos around photorealistic avatars of yourself that you can show up in all the different apps and your avatar can show across Facebook and Instagram and Messenger as well in Quest, and we'll expand that further. And I think I also commented before about our goal for 2022 to make it so that Horizon works not just in immersive VR but on 2D screens as well. Something you could potentially jump into those kind of worlds from Facebook or Instagram or different apps as well. So I think you're seeing some of that stuff will -- is already there. Some of it will come over the course of this year.
 
 Of course, the ability to message across apps is something that we've been working on for a while. You can already do that across Messenger and Instagram and there's more there that that we'll roll out over time as well. So I think you are going to see this stuff work seamlessly across the family.
+
+## More Q and A
 
 Operator
 
