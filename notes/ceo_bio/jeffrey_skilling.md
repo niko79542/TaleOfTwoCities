@@ -1,3 +1,10 @@
+doc_type: ceo_bio
+company_name: Enron    
+ceo_name: Jeffrey Skilling
+title: Skilling Bio
+published_at: 2001-02-01
+ingested_at: 2026-12-14
+
 # jeffrey skilling 
 
 ## bio

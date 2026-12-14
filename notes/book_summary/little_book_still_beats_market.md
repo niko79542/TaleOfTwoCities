@@ -1,3 +1,9 @@
+doc_type: book_summary
+title: The Little Book Beats Market
+source_name: Reddit
+published_at: 2024-10-15
+ingested_at: 2026-12-14
+
 # The little book that still beats the market 
 
 ## sumary

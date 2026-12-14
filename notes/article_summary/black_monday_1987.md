@@ -1,3 +1,10 @@
+
+doc_type: article_summary
+title: Stock Market Crash of 1987
+published_at: 1987-10-15
+ingested_at: 2026-12-14
+
+
 # Stock Market Crash of 1987
 
 ## summary 

@@ -1,3 +1,9 @@
+doc_type: book_summary
+title:  psychology of money
+source_name: Reddit
+published_at: 2019-10-15
+ingested_at: 2026-12-14
+
 ## psychology of money 
 
 ## summary

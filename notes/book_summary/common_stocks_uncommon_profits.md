@@ -1,3 +1,9 @@
+doc_type: book_summary
+title: Common Stocks Uncommon PRofits
+source_name: Reddit
+published_at: 2020-10-15
+ingested_at: 2026-12-14
+
 # common stocks uncommon profits 
 
 ## summary 

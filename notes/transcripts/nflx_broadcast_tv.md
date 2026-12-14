@@ -1,3 +1,10 @@
+doc_type: transcript
+ticker: NFLX
+quarter: Q4-2015
+title: NFLX Broadcast TV Prediction
+published_at: 2016-02-01
+ingested_at: 2026-12-14
+
 ## Netflix Q4 2015 Transcirpt 
 
 ## transcript 

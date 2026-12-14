@@ -1,3 +1,9 @@
+doc_type: article_summary
+title: Dotcom bubble Burst
+source_name: Wikipedia
+published_at: 2000-10-15
+ingested_at: 2026-12-14
+
 # The Dotcom Bubble Burst (2000)
 
 ## text

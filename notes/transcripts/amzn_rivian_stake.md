@@ -1,3 +1,10 @@
+doc_type: transcript
+ticker: AMZN
+quarter: Q4-2021
+title: Amazon Rivian Stake
+published_at: 2022-02-01
+ingested_at: 2026-12-14
+
 ## Contents:
 
     Prepared Remarks

@@ -1,3 +1,10 @@
+doc_type: transcript
+ticker: META
+quarter: Q4-2021
+title: Meta Platforms Daily Active Users
+published_at: 2022-02-02
+ingested_at: 2026-12-14
+
 ## Meta Platforms, Inc. (FB) Q4 2021 Earning Conference Call February 2, 2022 5:00 PM ET
 
 ## Company Participants

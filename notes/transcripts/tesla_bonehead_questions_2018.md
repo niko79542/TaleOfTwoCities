@@ -1,3 +1,10 @@
+doc_type: transcript
+ticker: TSLA
+quarter: Q1-2018
+title: Elon Switches to Youtube Questions
+published_at: 2018-04-15
+ingested_at: 2026-12-14
+
 ## Tesla Q1 2018; Bonehead Questions
 
 ## transcript Executives

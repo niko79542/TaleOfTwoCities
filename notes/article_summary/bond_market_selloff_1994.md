@@ -1,3 +1,9 @@
+doc_type: article_summary
+title: 1994 bond market crisis
+source_name: Wikipedia
+published_at: 1994-10-15
+ingested_at: 2026-12-14
+
 # 1994 bond market crisis
 
 ## summary 

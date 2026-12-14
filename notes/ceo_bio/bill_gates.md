@@ -1,3 +1,10 @@
+doc_type: ceo_bio
+ticker: MSFT
+ceo_name: Bill Gates
+title: Bill Gates Bio
+published_at: 2010-02-01
+ingested_at: 2026-12-14
+
 ## bill gates
 
 ## bio

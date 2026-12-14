@@ -1,3 +1,9 @@
+doc_type: book_summary
+title: Intelligent Investor
+source_name: Reddit
+published_at: 2023-10-15
+ingested_at: 2026-12-14
+
 ## intelligent investor
 
 ## summary 

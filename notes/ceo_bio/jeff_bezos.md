@@ -1,3 +1,10 @@
+doc_type: ceo_bio
+company_name: Amazon    
+ceo_name: Jeffrey Bezos
+title: Bezos Bio
+published_at: 2011-02-01
+ingested_at: 2026-12-14
+
 ## jeff bezos
 
 ## bio

@@ -1,3 +1,10 @@
+doc_type: ceo_bio
+company_name: Burger King
+ceo_name: Chris Kempczinski
+title: Kempczinski Bio
+published_at: 2010-02-01
+ingested_at: 2026-12-14
+
 ## Kempczinski
 
 ## bio
