@@ -46,3 +46,6 @@ In a statement on October 20, 1987, Fed Chairman Alan Greenspan said, "The Feder
 Some experts argue the Fed's response to Black Monday ushered in a new era of investor confidence in the central bank's ability to calm severe market downturns. Unlike many prior financial crises, the sharp losses stemming from Black Monday were not followed by an economic recession or a banking crisis. Former Fed Vice Chairman Donald Kohn said, "Unlike previous financial crises, the 1987 stock market decline was not associated with a deposit run or any other problem in the banking sector" (Kohn 2006). On the other hand, some argue that the Fed's response set a precedent that had the potential to exacerbate moral hazard (Cecchetti and Disyatat 2010).
 
 Stock markets quickly recovered a majority of their Black Monday losses. In just two trading sessions, the DJIA gained back 288 points, or 57 per
+## Key Takeaways
+
+Random test section added to ./article_summary/black_monday_1987.md.

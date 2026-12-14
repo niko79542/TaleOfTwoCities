@@ -79,3 +79,6 @@ The Psychology of Money
             Old anesthesia, pilot, poker quip "Hours and hours of boredom punctuated by moments of sheer terror." It's the same in investing.
 
                 Your success will be determined by how you respond to moments of terror, not the years spend on cruise control. 
+## Summary
+
+Random test section added to ./book_summary/psychology_of_money.md.

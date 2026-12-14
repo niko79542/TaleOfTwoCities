@@ -16,3 +16,6 @@ Bezos was born in Albuquerque, and raised in Houston and Miami. He graduated fro
 Bezos founded the aerospace manufacturer and sub-orbital spaceflight services company Blue Origin in 2000, and he flew into space on Blue Origin NS-16 in 2021. He purchased the major American newspaper The Washington Post in 2013 and manages many other investments through his venture capital firm, Bezos Expeditions.
 
 The first centibillionaire on the Forbes Real Time Billionaires Index, Bezos was named the "richest man in modern history" after his net worth increased to $150 billion in July 2018 ($190 billion in 2025).[8] On July 5, 2021, Bezos took over the role of executive chairman and stepped down as the CEO and president of Amazon, succeeded by Amazon Web Services CEO Andy Jassy.
+## Summary
+
+Random test section added to ./ceo_bio/jeff_bezos.md.

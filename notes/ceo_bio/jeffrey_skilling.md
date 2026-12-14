@@ -32,3 +32,6 @@ On April 17, 2001, Skilling made what became an infamous comment during a confer
 In June 2001, Skilling spoke at the Commonwealth Club of California, where he was heckled by Global Exchange protesters wearing pig masks and was partially struck by a pie on stage. A documentary, The Pie's the Limit, was later made about the incident.[26]
 
 Skilling unexpectedly resigned on August 14 of that year, citing personal reasons, and he soon sold large amounts of his shares in the corporation.[27] Then-chairman Kenneth Lay, who previously served as CEO for 15 years, returned as CEO until the company filed for bankruptcy protection during December 2001. When brought in front of congressional committees, Skilling stated that he had "no knowledge" of the complicated scandal that would eventually result in Enron's bankruptcy.[28]
+## Context
+
+Random test section added to ./ceo_bio/jeffrey_skilling.md.

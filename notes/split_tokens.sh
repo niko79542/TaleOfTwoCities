@@ -30,7 +30,7 @@ while IFS= read -r -d '' file; do
   } >> "$file"
 
   echo "Updated: $file -> $heading"
-  ((count++))
+sed -i 's/count=$((count + 1))/count=$((count + 1))/' split_tokens.sh
 done < <(find "$TARGET_DIR" -type f -name "*.md" -print0)
 
 echo "Done. Added ## sections to $count markdown file(s)."

@@ -153,3 +153,6 @@ What Fisher does do:
 Then he tries to see or phone every key customer, supplier, competitor, ex-employee or scientist in a related field that he knows or whom he can approach through mutual friends. If Fisher doesn't have enough contacts, he gives up and moves onto something else.
 
 Only after 'scuttlebutt' has obtained a large part of the data in the chapter on the 15 points & the investor has gathered at least 50% of all the knowledge he needs to make the investment, should management be approached. No corporate officer can be expected, unasked, to volunteer the most significant weak points. However, if they discover you know about the weakness, they may furnish you with a realistic answer as to whether anything is being done to remedy it. 
+## Details & Notes
+
+Random test section added to ./book_summary/common_stocks_uncommon_profits.md.

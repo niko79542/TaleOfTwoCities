@@ -17,3 +17,6 @@ During this time, several of the most hyped tech companies ended up declaring ba
 The proliferation of the World Wide Web (WWW) during the latter half of the 1990s ushered in a new era of internet-based companies, keen to capitalise on the wave of hype and anticipation the online world was expected to offer. Indeed, with the internet being widely heralded as one of the biggest technological breakthroughs of the time, it is perhaps no surprise that so many companies and investors wanted to capitalise on the hysteria that abounded.
 
 Arguably, the bubble began with the first public issuance of shares from an internet company—the web-browser developer Netscape, which staged its initial public offering (IPO) on August 9, 1995. The company provided, among other things, a new web browser, a programming language for web animation (JavaScript) and the ability to save certain browser information through cookies. But despite operating at a loss and having no discernible revenue streams, Netscape went public—and did so with considerable success. The stock was listed at $28 on the first morning of the offering but soon hit $58.25 on that day, meaning that its market capitalisation sat above $2.5 billion.
+## Summary
+
+Random test section added to ./article_summary/dot_com_bubble_burst_2000.md.

@@ -103,3 +103,7 @@ So without further ado, I present to you summary points of "The Intelligent Inve
     ROIC of 10% is attractive. 6-7% is tempting.
 
     Read company reports backwards and read the notes.
+
+## Overview
+
+Random test section added to ./book_summary/intelligent_investor.md.

@@ -381,3 +381,6 @@ Oh, yes, in terms of payments to partners, that clearly will play into the expen
 Deborah Crawford
 
 Thank you. Thanks to everybody for joining us today. We appreciate your time, and we look forward to speaking with you again.
+## Summary
+
+Random test section added to ./transcripts/meta_platforms_DAU.md.

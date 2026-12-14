@@ -69,3 +69,7 @@ You CAN'T predict future earnings. Wall Street has battalions of analysts trying
 Cash Flow – amount of money a company takes in as a result of doing business. You want to buy companies that don't need to spend a lot of money to make money IE = company spends 20 million to make 100 million is better than one that needs to spend 90 million to make 100 million. Formula = $20 stock with $2 per share annual cash flow has a 10-1 ratio which is standard (10%). $20 stock with $4 CF = 20% return on cash. Focus on free cash flow – what is left over after normal capital spending is taken out
 
 Debt to equity ratio - normal is 25% debt to 75% equity but higher equity % is better
+
+## Summary
+
+Random test section added to ./book_summary/one_up_on_wall_street.md.

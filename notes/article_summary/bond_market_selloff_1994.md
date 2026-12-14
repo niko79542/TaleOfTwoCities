@@ -19,3 +19,6 @@ Prior to the crash however, some financial analysts in the US had forecast a hik
 In the US, compared to the rest of the recovery after the recession, the fourth quarter of 1993 witnessed a notably higher rate of expansion at 5.9%.[5] Yet apprehension was raised amongst some over the prospect of an overheated economy, and triggered fears that inflation would overwhelm the growth and depress real wage gains. Former Salomon Brothers chief economist Henry Kaufman described how interest in junk bonds and derivatives had risen during the recession, but noted the economy's hastening pace as a warning for bond investors into the new year.[2]
 
 Other analysts offered a more optimistic outlook, arguing that inflationary pressures were relatively absent and failed to manifest despite the economy's recent recovery.[6] Ian Amstad of Chase Manhattan predicted that the yield curve would continue to flatten as long-term bond rates declined.[6] He suggested that President Bill Clinton's signing of the Omnibus Budget Reconciliation Act of 1993 would be a "favorable backdrop" for investors by providing additional downward pressure on future interest rates, thereby raising bond prices over time.[6]
+## Context
+
+Random test section added to ./article_summary/bond_market_selloff_1994.md.

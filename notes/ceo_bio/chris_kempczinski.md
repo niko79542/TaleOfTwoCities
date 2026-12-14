@@ -33,3 +33,6 @@ In 2026, Kempczinski announced their McDonald's NEXT strategy.[29]
 Big Arch burger video
 
 In March 2026, Kempczinski faced criticism for his short video promoting the Big Arch burger. Audiences described the video as forced and corporate, with Kempczinski repeatedly referring to the burger as a "product".[30] Social media users claimed he seemed unenthusiastic about eating the food. His video was widely mocked and parodied, including by the presidents of both Burger King Americas and Wendy's, as well as the spokesperson for A&W in Canada.[31]s
+## Next Steps
+
+Random test section added to ./ceo_bio/chris_kempczinski.md.

@@ -308,3 +308,10 @@ Dave Fildes -- Director of Investor Relations
 With that, thanks for joining us on the call today and for your questions. A replay will be available on our IR website for at least three months. We appreciate your interest in Amazon and look forward to speaking with you again next quarter.
 
 Duration: 43 minutes
+## Summary
+
+Random test section added to ./transcripts/amzn_rivian_stake.md.
+
+## Details & Notes
+
+Random test section added to ./transcripts/amzn_rivian_stake.md.

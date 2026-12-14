@@ -39,3 +39,6 @@ What the magic formula really does is that it ranks stocks in order of quality. 
 By now, you should be asking, “If this new fangled formula is so good, why isn’t everyone already using it? Huh? Huh? Check-mate, mister wall street.” And even if you aren’t asking that, the book has an answer anyway. Most people will not stick to a strategy that will sometimes underperform the market. They will simply abandon the strategy. This is where the author drops the F-bomb. Faith. You need to have faith and truly believe that the magic formula will work - because it’s hard to not give up during the periods when the formula is underperforming the market. Usually, the animal instincts tend to take over and kick all rational argument overboard.
 
 The author also tells you to give back to society and do good, now that you’re going to be all rich and famous. But you probably already have a laundry list of things to do, ready to go for when you become rich and famous. Let’s end this summary with a quote from the author - “Choosing individual stocks without any idea of what you’re looking for is like running through a dynamite factory with a burning match. You may live, but you’re still an idiot.”
+## Details & Notes
+
+Random test section added to ./book_summary/little_book_still_beats_market.md.
