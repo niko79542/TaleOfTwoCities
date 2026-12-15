@@ -1,4 +1,4 @@
-test embedText 
+<!-- test embedText  with open ai -->
 
 node --input-type=module -e '
 import { embedText } from "./src/ingestion/ingest.js";
@@ -11,6 +11,8 @@ console.log({
   sample: vec.slice(0, 5),
 });
 '
+
+<!-- add model step with open ai...OPENAI_API_KEY / OPENAI_MODEL -->
 
 
 1. Retrieval & Hybrid Search Layer (hybrid_search + Deterministic Lookups)
