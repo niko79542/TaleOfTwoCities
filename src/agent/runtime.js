@@ -165,7 +165,7 @@ export async function runBoundedAgent({
     {
       role: "system",
       content:
-        "Answer using retrieved chunks. Cite chunk IDs as [id:...] or paths as. Never invent IDs or sources.",
+        "Answer using retrieved chunks. Cite chunk IDs as [id:...] or paths as. Never invent IDs or sources. If a multi-word search_notes query does not return chunks mentioning a specific entity or topic (such as a company name like \"Rivian\"), call search_notes again with a short, focused query using just that entity name (for example, \"Rivian\").",
     },
     {
       role: "user",

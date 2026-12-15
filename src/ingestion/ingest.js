@@ -32,10 +32,42 @@ async function walkMarkdownFiles(dir) {
   return files;
 }
 
-// Placeholder embedding generator until you wire your embedding API
-async function embedText(_text) {
-  return new Array(1536).fill(0);
+const EMBEDDING_API_KEY = process.env.OPENAI_API_KEY;
+const EMBEDDING_MODEL = process.env.EMBEDDING_MODEL ?? "text-embedding-3-small";
+
+export async function embedText(text) {
+  if (!EMBEDDING_API_KEY) {
+    throw new Error("Missing OPENAI_API_KEY in environment");
+  }
+
+  const res = await fetch("https://api.openai.com/v1/embeddings", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${EMBEDDING_API_KEY}`,
+    },
+    body: JSON.stringify({
+      model: EMBEDDING_MODEL,
+      input: text,
+      dimensions: 1536,
+    }),
+  });
+
+  if (!res.ok) {
+    const body = await res.text();
+    throw new Error(`Embeddings API error (${res.status}): ${body}`);
+  }
+
+  const data = await res.json();
+  const vector = data?.data?.[0]?.embedding;
+
+  if (!Array.isArray(vector) || vector.length !== 1536) {
+    throw new Error(`Expected 1536-dim embedding, got ${vector?.length}`);
+  }
+
+  return vector;
 }
+
 
 export async function run({
   notesDir = NOTES_DIR,
@@ -101,38 +133,3 @@ if (isDirectRun) {
   });
 }
 
-// const EMBEDDING_API_KEY = process.env.OPENAI_API_KEY;
-// const EMBEDDING_MODEL = process.env.EMBEDDING_MODEL ?? "text-embedding-3-small";
-
-// async function embedText(text) {
-//   if (!EMBEDDING_API_KEY) {
-//     throw new Error("Missing OPENAI_API_KEY in environment");
-//   }
-
-//   const res = await fetch("https://api.openai.com/v1/embeddings", {
-//     method: "POST",
-//     headers: {
-//       "Content-Type": "application/json",
-//       Authorization: `Bearer ${EMBEDDING_API_KEY}`,
-//     },
-//     body: JSON.stringify({
-//       model: EMBEDDING_MODEL,
-//       input: text,
-//       dimensions: 1536,
-//     }),
-//   });
-
-//   if (!res.ok) {
-//     const body = await res.text();
-//     throw new Error(`Embeddings API error (${res.status}): ${body}`);
-//   }
-
-//   const data = await res.json();
-//   const vector = data?.data?.[0]?.embedding;
-
-//   if (!Array.isArray(vector) || vector.length !== 1536) {
-//     throw new Error(`Expected 1536-dim embedding, got ${vector?.length}`);
-//   }
-
-//   return vector;
-// }

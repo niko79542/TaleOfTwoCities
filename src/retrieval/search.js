@@ -108,6 +108,8 @@ export async function hybridSearch({
     LIMIT $4;
   `;
 
+
+
   const { rows } = await pool.query(sql, [
     vectorLiteral,
     filterJson,

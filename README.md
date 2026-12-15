@@ -63,3 +63,10 @@ SELECT count(*) AS total_chunks,
        count(*) FILTER (WHERE content ILIKE '%amzn%' OR title ILIKE '%amzn%') AS matching_chunks
 FROM chunks;
 "
+
+# c. Test Sample Query 
+
+## What do my notes say about Rivian investment and capital allocation?
+
+$ node --env-file=.env ./src/server/index.js
+$ curl -N -X POST http://localhost:3000/chat   -H "Content-Type: application/json"   -d '{"message":"What do my notes say about Rivian investment and capital allocation?"}'
