@@ -55,3 +55,11 @@ docker compose down -v
 docker compose up -d
 docker compose exec -T postgres psql -U postgres -d tale_of_two_cities -f - < migrations/001_init_chunks.sql
 node --env-file=.env src/ingestion/ingest.js
+
+# b. example query
+
+docker compose exec -T postgres psql -U postgres -d tale_of_two_cities -c "
+SELECT count(*) AS total_chunks,
+       count(*) FILTER (WHERE content ILIKE '%amzn%' OR title ILIKE '%amzn%') AS matching_chunks
+FROM chunks;
+"

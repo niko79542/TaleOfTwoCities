@@ -70,7 +70,6 @@ console.log({
 
 4. Optional Extensions Once the Core Works
 
-    Incremental ingestion: Track file content hashes (sha256) so re-running ingestion skips unchanged .md files and only re-embeds modified ones.
 
     Lightweight UI or CLI client: Add a minimal terminal or web client to watch SSE events (tool_call, tool_result, token, done) in real time while testing queries.
 
