@@ -70,3 +70,56 @@ FROM chunks;
 
 $ node --env-file=.env ./src/server/index.js
 $ curl -N -X POST http://localhost:3000/chat   -H "Content-Type: application/json"   -d '{"message":"What do my notes say about Rivian investment and capital allocation?"}'
+
+### Benchmarking
+
++ Retrieval time to hit OpenAI APIs dwarfed response times for sample database of this size
++ While chunk size created limitations on POST /chat response times.
++ In order to reduce costs we could place additional limits on rounds called to the llm 
++ Longer questions requiring multiple chunks of context passed to the LLM slowed down response times and increased cost.  
++ For this, we could truncate text per chunk.
++ We can also instruct the agent to "Keep answers concise and well-structured, citing only retrieved chunk IDs or source paths."
+
+# Benchmarking embedding LLM Call vs postgres hybrid search (tsv and halfvec)
+
+$ node --env-file=.env ./scripts/bench-retrieval.js
+
+Samples: 24 (12 queries x 2 runs)
+
+embed_ms       | p50:  296.42 ms | p95: 1081.85 ms | p99: 1093.66 ms | max: 1093.66 ms
+db_hybrid_ms   | p50:    8.39 ms | p95:   27.65 ms | p99:  123.83 ms | max:  123.83 ms
+total_ms       | p50:  305.06 ms | p95: 1102.88 ms | p99: 1109.50 ms | max: 1109.50 ms
+
+# Monitor Time to Frist Token, Tokens Used, Average Rounds used
+
+$ node --env-file=.env ./src/server/index.js
+$ node --env-file=.env ./scripts/bench-chat.js
+
+Samples: 12 (6 queries x 2 runs)
+
+llm_ms         | p50:   8659.2 ms | p95:  15447.6 ms | p99:  15447.6 ms | max:  15447.6 ms
+ttft_ms        | p50:   8696.5 ms | p95:  15467.2 ms | p99:  15467.2 ms | max:  15467.2 ms
+total_ms       | p50:   8696.6 ms | p95:  15467.6 ms | p99:  15467.6 ms | max:  15467.6 ms
+
+Avg roundsUsed: 2.50 | Avg tokensUsed: 9111
+
+# Does rounds used or certain types of questions result in increased response times?
++ Is response times based on questions we have no relevant chunks for ?  
++ Or is it a factor of the size of the chunks/context required to be passed to the llm?
+
+$ node --env-file=.env ./scripts/bench-chat.js
+run=1 | rounds=3 | llm= 5971ms | ttft= 6142ms | total= 6143ms | What do my notes say about Rivian investment and capital allocation?
+
+run=1 | rounds=2 | llm=10841ms | ttft=10854ms | total=10854ms | Summarize my notes on capital allocation and value investing.
+
+run=1 | rounds=3 | llm=11630ms | ttft=11673ms | total=11674ms | What do my notes say about margin of safety and intrinsic value?
+
+run=1 | rounds=2 | llm=14523ms | ttft=14539ms | total=14539ms | What happened in the 1987 stock market crash and 1994 bond market crisis?
+
+run=1 | rounds=2 | llm= 9386ms | ttft= 9419ms | total= 9419ms | What do my notes say about long-term compounding and competitive moat?
+
+run=1 | rounds=2 | llm= 2851ms | ttft= 2866ms | total= 2866ms | Do my notes mention anything about municipal bond defaults?
+
+run=2 | rounds=3 | llm= 4692ms | ttft= 4710ms | total= 4710ms | What do my notes say about Rivian investment and capital allocation?
+
+run=2 | rounds=2 | llm=10631ms | ttft=10655ms | total=10656ms | Summarize my notes on capital allocation and value investing.
