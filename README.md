@@ -2,6 +2,10 @@
 
 A Node.js (ESM) and PostgreSQL (`pgvector`) Retrieval-Augmented Generation service combining dense vector search, full-text search with Reciprocal Rank Fusion (RRF), deterministic/keyword fallbacks, a bounded tool-calling agent (`max_rounds = 3`), and Server-Sent Events (SSE) streaming.
 
+## Query Demo
+
+![Server query demo](assets/query-demo.gif)
+
 ## Architecture Overview
 
 * **Hybrid Retrieval (`src/retrieval/search.js`):** Combines semantic similarity (`halfvec` cosine distance via HNSW) and lexical ranking (`tsv` full-text search via GIN) using Reciprocal Rank Fusion, with optional JSON metadata filtering (`doc_type`, `section`, `source_path`). Falls back to keyword search when valid 1536-dimension query embeddings are unavailable or fail.
