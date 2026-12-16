@@ -50,8 +50,11 @@ curl -N -X POST http://localhost:3000/chat \
   -H "Content-Type: application/json" \
   -d '{"message":"Summarize my notes"}'
 
+```
 
 ### Troubleshooting
+
+```bash
 
 # a.  Restart Docker / PG, Rerun migrations
 
@@ -75,6 +78,8 @@ FROM chunks;
 $ node --env-file=.env ./src/server/index.js
 $ curl -N -X POST http://localhost:3000/chat   -H "Content-Type: application/json"   -d '{"message":"What do my notes say about Rivian investment and capital allocation?"}'
 
+```
+
 ### Benchmarking
 
 + Retrieval time to hit OpenAI APIs dwarfed response times for sample database of this size
@@ -83,6 +88,8 @@ $ curl -N -X POST http://localhost:3000/chat   -H "Content-Type: application/jso
 + Longer questions requiring multiple chunks of context passed to the LLM slowed down response times and increased cost.  
 + For this, we could truncate text per chunk.
 + We can also instruct the agent to "Keep answers concise and well-structured, citing only retrieved chunk IDs or source paths."
+
+```bash
 
 # Benchmarking embedding LLM Call vs postgres hybrid search (tsv and halfvec)
 
@@ -107,9 +114,15 @@ total_ms       | p50:   8696.6 ms | p95:  15467.6 ms | p99:  15467.6 ms | max:  
 
 Avg roundsUsed: 2.50 | Avg tokensUsed: 9111
 
-# Does rounds used or certain types of questions result in increased response times?
+```
+
+# Investigating Response times
+
+### Does rounds used or certain types of questions result in increased response times?
 + Is response times based on questions we have no relevant chunks for ?  
 + Or is it a factor of the size of the chunks/context required to be passed to the llm?
+
+```bash
 
 $ node --env-file=.env ./scripts/bench-chat.js
 run=1 | rounds=3 | llm= 5971ms | ttft= 6142ms | total= 6143ms | What do my notes say about Rivian investment and capital allocation?
@@ -127,3 +140,5 @@ run=1 | rounds=2 | llm= 2851ms | ttft= 2866ms | total= 2866ms | Do my notes ment
 run=2 | rounds=3 | llm= 4692ms | ttft= 4710ms | total= 4710ms | What do my notes say about Rivian investment and capital allocation?
 
 run=2 | rounds=2 | llm=10631ms | ttft=10655ms | total=10656ms | Summarize my notes on capital allocation and value investing.
+
+```
